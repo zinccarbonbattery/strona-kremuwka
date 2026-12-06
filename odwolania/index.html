@@ -106,15 +106,15 @@
     }
 
     main {
-      max-width: 720px;
+      max-width: 760px;
       width: 100%;
-      margin: 38px auto 64px;
+      margin: 34px auto 64px;
       padding: 0 20px;
       flex: 1;
     }
 
     .hero-box {
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
 
     .pill {
@@ -142,7 +142,32 @@
 
     .subtitle {
       color: var(--muted);
-      font-size: 0.98rem;
+      font-size: 0.96rem;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .tab-btn {
+      flex: 1;
+      background: var(--bg-card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .tab-btn.active {
+      color: #161106;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-color: transparent;
     }
 
     .card {
@@ -153,18 +178,30 @@
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
 
-    .info-banner {
-      background: rgba(88, 101, 242, 0.1);
-      border: 1px solid rgba(88, 101, 242, 0.28);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin-bottom: 22px;
-      font-size: 0.88rem;
-      color: #d6dcff;
+    .hidden {
+      display: none !important;
     }
 
-    .info-banner strong {
-      color: #ffffff;
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .rule-chip {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .rule-chip strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 2px;
     }
 
     .form-group {
@@ -289,7 +326,7 @@
     .status-box {
       display: none;
       margin-top: 18px;
-      padding: 14px 16px;
+      padding: 15px 17px;
       border-radius: 12px;
       font-size: 0.92rem;
       font-weight: 500;
@@ -347,15 +384,32 @@
   <main>
     <div class="hero-box">
       <div class="pill">⚖️ Kancelaria Odwołań</div>
-      <h1>Odwołanie od bana na serwerze</h1>
+      <h1>Odwołanie od bana i status sprawy</h1>
       <p class="subtitle">
-        Wypełnij formularz poniżej. Zgłoszenie trafi bezpośrednio do administracji Parafii Kremuwka przez Papaj Bota wraz z podglądem Twojej kartoteki.
+        Złóż wniosek o zdjęcie bana albo sprawdź aktualny status rozpatrywania i termin karencji.
       </p>
     </div>
 
-    <div class="card">
-      <div class="info-banner">
-        <strong>Zanim wyślesz:</strong> Podaj swoje numeryczne <strong>Discord User ID</strong> (17–20 cyfr, np. <code>702048768295698454</code>). Możesz je skopiować w ustawieniach Discorda po włączeniu <em>Trybu dewelopera</em>.
+    <div class="tabs">
+      <button type="button" class="tab-btn active" id="tabSubmitBtn">📝 Złóż odwołanie</button>
+      <button type="button" class="tab-btn" id="tabStatusBtn">🔍 Sprawdź status odwołania</button>
+    </div>
+
+    <!-- ZAKŁADKA 1: FORMULARZ ODWOŁANIA -->
+    <div class="card" id="submitCard">
+      <div class="rules-grid">
+        <div class="rule-chip">
+          <strong>Ban za 3 warny</strong>
+          Odwołanie możliwe po <strong>1 miesiącu</strong> od bana.
+        </div>
+        <div class="rule-chip">
+          <strong>Warn w okresie pokuty</strong>
+          Odwołanie możliwe po <strong>6,5 miesiącach</strong>.
+        </div>
+        <div class="rule-chip">
+          <strong>Treści nielegalne / odrzucenie</strong>
+          Treści nielegalne: <strong>brak odwołania</strong>. Po odrzuceniu: <strong>+1 miesiąc</strong>.
+        </div>
       </div>
 
       <form id="appealForm" novalidate>
@@ -364,14 +418,13 @@
           <input
             type="text"
             id="userId"
-            name="userId"
             inputmode="numeric"
             pattern="[0-9]{17,20}"
             maxlength="20"
             placeholder="Np. 702048768295698454"
             required
           />
-          <span class="hint">Tylko cyfry (17–20 znaków) – na tej podstawie bot sprawdzi Twoją kartotekę i zdejmie bana po akceptacji.</span>
+          <span class="hint">Numeryczne ID konta (17–20 cyfr) skopiowane w trybie dewelopera Discorda.</span>
         </div>
 
         <div class="form-group">
@@ -379,9 +432,8 @@
           <input
             type="text"
             id="banReason"
-            name="banReason"
             maxlength="250"
-            placeholder="Np. 3 ostrzeżenia (herezja) / Nieporozumienie na czacie"
+            placeholder="Np. 3 ostrzeżenia (herezja) / Złamanie regulaminu"
             required
           />
         </div>
@@ -390,16 +442,15 @@
           <label for="appealReason">Dlaczego ban powinien zostać zdjęty? *</label>
           <textarea
             id="appealReason"
-            name="appealReason"
-            maxlength="1500"
-            placeholder="Opisz szczerze sytuację, dlaczego prosisz o drugą szansę i czy akceptujesz 3-miesięczny okres pokuty..."
+            maxlength="1400"
+            placeholder="Wyjaśnij sytuację i napisz, dlaczego prosisz o unbana oraz akceptujesz 3-miesięczny okres pokuty..."
             required
           ></textarea>
-          <span class="hint">Minimum 15 znaków, maksimum 1500 znaków.</span>
+          <span class="hint">Minimum 15 znaków, maksimum 1400 znaków.</span>
         </div>
 
         <div class="captcha-box">
-          <label for="captchaAnswer">Weryfikacja CAPTCHA (anty-spam) *</label>
+          <label for="captchaAnswer">Weryfikacja CAPTCHA *</label>
           <div class="captcha-row">
             <div class="captcha-challenge" id="captchaQuestion">...</div>
             <input
@@ -410,14 +461,31 @@
               autocomplete="off"
               required
             />
-            <button type="button" class="btn-refresh" id="refreshCaptchaBtn">↻ Odśwież</button>
+            <button type="button" class="btn-refresh" id="refreshCaptchaBtn">↻ Nowe działanie</button>
           </div>
-          <span class="hint" id="captchaHint">Wpisz wynik działania obok, aby potwierdzić, że nie jesteś botem.</span>
         </div>
 
-        <button type="submit" class="btn-submit" id="submitBtn">Wyślij odwołanie do administracji</button>
+        <button type="submit" class="btn-submit" id="submitBtn">Wyślij odwołanie do Papaj Bota</button>
+        <div id="submitStatusBox" class="status-box" role="alert"></div>
+      </form>
+    </div>
 
-        <div id="statusBox" class="status-box" role="alert"></div>
+    <!-- ZAKŁADKA 2: SPRAWDZANIE STATUSU -->
+    <div class="card hidden" id="statusCard">
+      <form id="statusCheckForm" novalidate>
+        <div class="form-group">
+          <label for="lookupQuery">Podaj swoje Discord User ID lub kod zgłoszenia (np. ODW-A1B2C3)</label>
+          <input
+            type="text"
+            id="lookupQuery"
+            maxlength="32"
+            placeholder="Np. 702048768295698454 lub ODW-A1B2C3"
+            required
+          />
+          <span class="hint">Sprawdzisz tutaj, czy odwołanie jest w trakcie weryfikacji, czy zostało zaakceptowane/odrzucone, oraz do kiedy obowiązuje blokada czasowa.</span>
+        </div>
+        <button type="submit" class="btn-submit" id="checkStatusBtn">Sprawdź aktualny status</button>
+        <div id="lookupStatusBox" class="status-box" role="alert"></div>
       </form>
     </div>
   </main>
@@ -426,182 +494,6 @@
     Parafia Kremuwka • <a href="https://kremuwka.int.yt">kremuwka.int.yt</a> • Zaproszenie: <a href="https://discord.gg/MpRr2Hcfgn">discord.gg/MpRr2Hcfgn</a>
   </footer>
 
-  <script>
-    // =========================================================================
-    // KONFIGURACJA POŁĄCZENIA Z PAPAJ BOTEM
-    // Zostaw puste "" dopóki nie podepniemy domeny API bota (np. "https://api.kremuwka.int.yt")
-    // =========================================================================
-    const BOT_API_BASE_URL = "";
-
-    const form = document.getElementById("appealForm");
-    const userIdInput = document.getElementById("userId");
-    const banReasonInput = document.getElementById("banReason");
-    const appealReasonInput = document.getElementById("appealReason");
-    const captchaQuestionEl = document.getElementById("captchaQuestion");
-    const captchaAnswerInput = document.getElementById("captchaAnswer");
-    const refreshCaptchaBtn = document.getElementById("refreshCaptchaBtn");
-    const submitBtn = document.getElementById("submitBtn");
-    const statusBox = document.getElementById("statusBox");
-
-    let currentCaptcha = {
-      token: null,
-      expectedLocalAnswer: null,
-    };
-
-    function showStatus(type, htmlMessage) {
-      statusBox.className = `status-box ${type}`;
-      statusBox.innerHTML = htmlMessage;
-    }
-
-    function generateLocalMathCaptcha() {
-      const a = Math.floor(Math.random() * 15) + 3;
-      const b = Math.floor(Math.random() * 12) + 2;
-      currentCaptcha = {
-        token: null,
-        expectedLocalAnswer: String(a + b),
-      };
-      captchaQuestionEl.textContent = `${a} + ${b} = ?`;
-      captchaAnswerInput.value = "";
-    }
-
-    async function loadCaptcha() {
-      if (!BOT_API_BASE_URL) {
-        generateLocalMathCaptcha();
-        return;
-      }
-
-      try {
-        captchaQuestionEl.textContent = "Ładowanie...";
-        const res = await fetch(`${BOT_API_BASE_URL.replace(/\/$/, "")}/api/captcha`, {
-          method: "GET",
-          headers: { Accept: "application/json" },
-        });
-        if (!res.ok) throw new Error("Błąd pobierania CAPTCHA z API bota");
-        const data = await res.json();
-        currentCaptcha = {
-          token: data.token,
-          expectedLocalAnswer: null,
-        };
-        captchaQuestionEl.textContent = `${data.question} = ?`;
-        captchaAnswerInput.value = "";
-      } catch (err) {
-        generateLocalMathCaptcha();
-      }
-    }
-
-    refreshCaptchaBtn.addEventListener("click", () => {
-      loadCaptcha();
-    });
-
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-
-      const userId = userIdInput.value.trim();
-      const banReason = banReasonInput.value.trim();
-      const appealReason = appealReasonInput.value.trim();
-      const captchaAnswer = captchaAnswerInput.value.trim();
-
-      if (!/^\d{17,20}$/.test(userId)) {
-        showStatus("error", "❌ Podaj poprawne numeryczne <strong>Discord User ID</strong> (17–20 cyfr).");
-        userIdInput.focus();
-        return;
-      }
-
-      if (banReason.length < 3) {
-        showStatus("error", "❌ Wpisz, za co otrzymałeś bana (minimum 3 znaki).");
-        banReasonInput.focus();
-        return;
-      }
-
-      if (appealReason.length < 15) {
-        showStatus("error", "❌ Uzasadnienie jest za krótkie – napisz minimum 15 znaków.");
-        appealReasonInput.focus();
-        return;
-      }
-
-      if (!captchaAnswer) {
-        showStatus("error", "❌ Rozwiąż zadanie CAPTCHA przed wysłaniem formularza.");
-        captchaAnswerInput.focus();
-        return;
-      }
-
-      // Tryb tymczasowy (zanim podepniemy domenę API bota)
-      if (!BOT_API_BASE_URL) {
-        if (captchaAnswer !== currentCaptcha.expectedLocalAnswer) {
-          showStatus("error", "❌ Niepoprawny wynik CAPTCHA. Spróbuj ponownie.");
-          generateLocalMathCaptcha();
-          return;
-        }
-
-        const summary = [
-          `User ID: ${userId}`,
-          `Powód bana: ${banReason}`,
-          `Uzasadnienie: ${appealReason}`,
-        ].join("\n");
-
-        try {
-          await navigator.clipboard.writeText(summary);
-        } catch (_) {}
-
-        showStatus(
-          "pending",
-          "⏳ <strong>Formularz jest gotowy, ale API Papaj Bota nie jest jeszcze podpięte pod domenę.</strong><br>" +
-            "Treść Twojego odwołania została skopiowana do schowka, aby niczego nie stracić."
-        );
-        generateLocalMathCaptcha();
-        return;
-      }
-
-      // Tryb docelowy z podpiętym API Papaj Bota
-      submitBtn.disabled = true;
-      submitBtn.textContent = "Wysyłanie do Papaj Bota...";
-
-      try {
-        const response = await fetch(`${BOT_API_BASE_URL.replace(/\/$/, "")}/api/odwolania`, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            userId,
-            banReason,
-            appealReason,
-            captchaToken: currentCaptcha.token,
-            captchaAnswer,
-          }),
-        });
-
-        const result = await response.json().catch(() => ({}));
-
-        if (!response.ok || !result.ok) {
-          showStatus(
-            "error",
-            `❌ ${result.error || "Nie udało się wysłać odwołania. Sprawdź dane i spróbuj ponownie."}`
-          );
-          await loadCaptcha();
-          return;
-        }
-
-        form.reset();
-        await loadCaptcha();
-        showStatus(
-          "success",
-          `✅ <strong>Odwołanie wysłane!</strong> Numer zgłoszenia: <code>${result.appealId || "ZAPISANO"}</code>.<br>` +
-            "Administracja otrzymała je na Discordzie i rozpatrzy Twój wniosek."
-        );
-      } catch (err) {
-        showStatus(
-          "error",
-          "❌ Brak połączenia z serwerem Papaj Bota. Spróbuj ponownie za chwilę."
-        );
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.textContent = "Wyślij odwołanie do administracji";
-      }
-    });
-
-    loadCaptcha();
-  </script>
+  <script src="index.js">
 </body>
 </html>
