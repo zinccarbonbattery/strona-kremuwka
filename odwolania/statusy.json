@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026, 13:51",
+  "updated_at": "06.12.2026, 13:52",
   "by_user": {
     "1407825621849215027": {
       "appealId": "ODW-PU5VF8",
@@ -9,6 +9,15 @@
       "reasonNote": "Ten ban dotyczy treści nielegalnych / naruszenia bez możliwości odwołania.",
       "unlockAtText": null,
       "updatedAt": "06.12.2026, 13:13"
+    },
+    "1079496298354454719": {
+      "appealId": "ODW-QMMRYR",
+      "userId": "1079496298354454719",
+      "status": "UNDER_REVIEW",
+      "statusLabel": "Sprawdzane przez administrację",
+      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
+      "unlockAtText": null,
+      "updatedAt": "06.12.2026, 13:52"
     }
   },
   "by_code": {
@@ -20,6 +29,15 @@
       "reasonNote": "Ten ban dotyczy treści nielegalnych / naruszenia bez możliwości odwołania.",
       "unlockAtText": null,
       "updatedAt": "06.12.2026, 13:13"
+    },
+    "ODW-QMMRYR": {
+      "appealId": "ODW-QMMRYR",
+      "userId": "1079496298354454719",
+      "status": "UNDER_REVIEW",
+      "statusLabel": "Sprawdzane przez administrację",
+      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
+      "unlockAtText": null,
+      "updatedAt": "06.12.2026, 13:52"
     }
   }
 }
