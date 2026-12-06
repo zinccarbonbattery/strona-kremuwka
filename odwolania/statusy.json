@@ -13,10 +13,10 @@
     "1079496298354454719": {
       "appealId": "ODW-GT3UJC",
       "userId": "1079496298354454719",
-      "status": "UNDER_REVIEW",
-      "statusLabel": "Sprawdzane przez administrację",
-      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
-      "unlockAtText": null,
+      "status": "REJECTED",
+      "statusLabel": "Odrzucono",
+      "reasonNote": "Odwołanie odrzucone przez satsumapl.. Kolejne odwołanie możesz złożyć od: 06.01.2027, 13:59.",
+      "unlockAtText": "06.01.2027, 13:59",
       "updatedAt": "06.12.2026, 13:59"
     }
   },
@@ -33,10 +33,10 @@
     "ODW-GT3UJC": {
       "appealId": "ODW-GT3UJC",
       "userId": "1079496298354454719",
-      "status": "UNDER_REVIEW",
-      "statusLabel": "Sprawdzane przez administrację",
-      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
-      "unlockAtText": null,
+      "status": "REJECTED",
+      "statusLabel": "Odrzucono",
+      "reasonNote": "Odwołanie odrzucone przez satsumapl.. Kolejne odwołanie możesz złożyć od: 06.01.2027, 13:59.",
+      "unlockAtText": "06.01.2027, 13:59",
       "updatedAt": "06.12.2026, 13:59"
     }
   }
