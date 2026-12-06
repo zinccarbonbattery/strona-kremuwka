@@ -9,6 +9,15 @@
       "reasonNote": "Ten ban dotyczy treści nielegalnych / naruszenia bez możliwości odwołania.",
       "unlockAtText": null,
       "updatedAt": "06.12.2026, 13:13"
+    },
+    "1079496298354454719": {
+      "appealId": "ODW-JT3VWZ",
+      "userId": "1079496298354454719",
+      "status": "UNDER_REVIEW",
+      "statusLabel": "Sprawdzane przez administrację",
+      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
+      "unlockAtText": null,
+      "updatedAt": "06.12.2026, 13:45"
     }
   },
   "by_code": {
@@ -20,6 +29,15 @@
       "reasonNote": "Ten ban dotyczy treści nielegalnych / naruszenia bez możliwości odwołania.",
       "unlockAtText": null,
       "updatedAt": "06.12.2026, 13:13"
+    },
+    "ODW-JT3VWZ": {
+      "appealId": "ODW-JT3VWZ",
+      "userId": "1079496298354454719",
+      "status": "UNDER_REVIEW",
+      "statusLabel": "Sprawdzane przez administrację",
+      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
+      "unlockAtText": null,
+      "updatedAt": "06.12.2026, 13:45"
     }
   }
 }
