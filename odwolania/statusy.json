@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026, 13:18",
+  "updated_at": "06.12.2026, 13:24",
   "by_user": {
     "1407825621849215027": {
       "appealId": "ODW-PU5VF8",
@@ -9,15 +9,6 @@
       "reasonNote": "Ten ban dotyczy treści nielegalnych / naruszenia bez możliwości odwołania.",
       "unlockAtText": null,
       "updatedAt": "06.12.2026, 13:13"
-    },
-    "1079496298354454719": {
-      "appealId": null,
-      "userId": "1079496298354454719",
-      "status": "COOLDOWN_BAN_1M",
-      "statusLabel": "Zablokowane do końca karencji",
-      "reasonNote": "Ban za 3 warny / naruszenie regulaminu wymaga odczekania 1 miesiąca. Możesz odwołać się dopiero od: 06.01.2027, 13:18.",
-      "unlockAtText": "06.01.2027, 13:18",
-      "updatedAt": "06.12.2026, 13:18"
     }
   },
   "by_code": {
