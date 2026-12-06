@@ -22,10 +22,10 @@
     "21373206969696969696": {
       "appealId": "ODW-WW25EK",
       "userId": "21373206969696969696",
-      "status": "UNDER_REVIEW",
-      "statusLabel": "Sprawdzane przez administrację",
-      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
-      "unlockAtText": null,
+      "status": "REJECTED",
+      "statusLabel": "Odrzucono",
+      "reasonNote": "Odwołanie odrzucone przez trojekk. Kolejne odwołanie możesz złożyć od: 06.01.2027, 14:39.",
+      "unlockAtText": "06.01.2027, 14:39",
       "updatedAt": "06.12.2026, 14:39"
     }
   },
@@ -51,10 +51,10 @@
     "ODW-WW25EK": {
       "appealId": "ODW-WW25EK",
       "userId": "21373206969696969696",
-      "status": "UNDER_REVIEW",
-      "statusLabel": "Sprawdzane przez administrację",
-      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
-      "unlockAtText": null,
+      "status": "REJECTED",
+      "statusLabel": "Odrzucono",
+      "reasonNote": "Odwołanie odrzucone przez trojekk. Kolejne odwołanie możesz złożyć od: 06.01.2027, 14:39.",
+      "unlockAtText": "06.01.2027, 14:39",
       "updatedAt": "06.12.2026, 14:39"
     }
   }
