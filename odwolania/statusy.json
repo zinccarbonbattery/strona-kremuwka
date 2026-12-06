@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026, 14:02",
+  "updated_at": "06.12.2026, 14:39",
   "by_user": {
     "1407825621849215027": {
       "appealId": "ODW-PU5VF8",
@@ -18,6 +18,15 @@
       "reasonNote": "Odwołanie zaakceptowane przez satsumapl.. Okres pokuty aktywny do 2027-03-06 13:02 UTC.",
       "unlockAtText": null,
       "updatedAt": "06.12.2026, 14:02"
+    },
+    "21373206969696969696": {
+      "appealId": "ODW-WW25EK",
+      "userId": "21373206969696969696",
+      "status": "UNDER_REVIEW",
+      "statusLabel": "Sprawdzane przez administrację",
+      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
+      "unlockAtText": null,
+      "updatedAt": "06.12.2026, 14:39"
     }
   },
   "by_code": {
@@ -38,6 +47,15 @@
       "reasonNote": "Odwołanie zaakceptowane przez satsumapl.. Okres pokuty aktywny do 2027-03-06 13:02 UTC.",
       "unlockAtText": null,
       "updatedAt": "06.12.2026, 14:02"
+    },
+    "ODW-WW25EK": {
+      "appealId": "ODW-WW25EK",
+      "userId": "21373206969696969696",
+      "status": "UNDER_REVIEW",
+      "statusLabel": "Sprawdzane przez administrację",
+      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
+      "unlockAtText": null,
+      "updatedAt": "06.12.2026, 14:39"
     }
   }
 }
