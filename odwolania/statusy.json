@@ -13,9 +13,9 @@
     "1079496298354454719": {
       "appealId": "ODW-JT3VWZ",
       "userId": "1079496298354454719",
-      "status": "UNDER_REVIEW",
-      "statusLabel": "Sprawdzane przez administrację",
-      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
+      "status": "ACCEPTED",
+      "statusLabel": "Zaakceptowano – Unban nadany (okres pokuty 3 mies.)",
+      "reasonNote": "Odwołanie zaakceptowane przez satsumapl.. Okres pokuty aktywny do 2027-03-06 12:45 UTC.",
       "unlockAtText": null,
       "updatedAt": "06.12.2026, 13:45"
     }
@@ -33,9 +33,9 @@
     "ODW-JT3VWZ": {
       "appealId": "ODW-JT3VWZ",
       "userId": "1079496298354454719",
-      "status": "UNDER_REVIEW",
-      "statusLabel": "Sprawdzane przez administrację",
-      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
+      "status": "ACCEPTED",
+      "statusLabel": "Zaakceptowano – Unban nadany (okres pokuty 3 mies.)",
+      "reasonNote": "Odwołanie zaakceptowane przez satsumapl.. Okres pokuty aktywny do 2027-03-06 12:45 UTC.",
       "unlockAtText": null,
       "updatedAt": "06.12.2026, 13:45"
     }
