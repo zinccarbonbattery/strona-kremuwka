@@ -1,1 +1,25 @@
-
+{
+  "updated_at": "06.12.2026, 13:28",
+  "by_user": {
+    "1407825621849215027": {
+      "appealId": "ODW-PU5VF8",
+      "userId": "1407825621849215027",
+      "status": "BLOCKED_ILLEGAL",
+      "statusLabel": "Odrzucono automatycznie (karencja / brak możliwości odwołania)",
+      "reasonNote": "Ten ban dotyczy treści nielegalnych / naruszenia bez możliwości odwołania.",
+      "unlockAtText": null,
+      "updatedAt": "06.12.2026, 13:13"
+    }
+  },
+  "by_code": {
+    "ODW-PU5VF8": {
+      "appealId": "ODW-PU5VF8",
+      "userId": "1407825621849215027",
+      "status": "BLOCKED_ILLEGAL",
+      "statusLabel": "Odrzucono automatycznie (karencja / brak możliwości odwołania)",
+      "reasonNote": "Ten ban dotyczy treści nielegalnych / naruszenia bez możliwości odwołania.",
+      "unlockAtText": null,
+      "updatedAt": "06.12.2026, 13:13"
+    }
+  }
+}
