@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026, 13:35",
+  "updated_at": "06.12.2026, 13:36",
   "by_user": {
     "1407825621849215027": {
       "appealId": "ODW-PU5VF8",
@@ -13,11 +13,11 @@
     "1079496298354454719": {
       "appealId": "ODW-2R5LGC",
       "userId": "1079496298354454719",
-      "status": "UNDER_REVIEW",
-      "statusLabel": "Sprawdzane przez administrację",
-      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
+      "status": "ACCEPTED",
+      "statusLabel": "Zaakceptowano – Unban nadany (okres pokuty 3 mies.)",
+      "reasonNote": "Odwołanie zaakceptowane przez tenikokoro. Okres pokuty aktywny do 2027-03-06 12:36 UTC.",
       "unlockAtText": null,
-      "updatedAt": "06.12.2026, 13:35"
+      "updatedAt": "06.12.2026, 13:36"
     }
   },
   "by_code": {
@@ -33,11 +33,11 @@
     "ODW-2R5LGC": {
       "appealId": "ODW-2R5LGC",
       "userId": "1079496298354454719",
-      "status": "UNDER_REVIEW",
-      "statusLabel": "Sprawdzane przez administrację",
-      "reasonNote": "Zgłoszenie trafiło do administracji i oczekuje na decyzję.",
+      "status": "ACCEPTED",
+      "statusLabel": "Zaakceptowano – Unban nadany (okres pokuty 3 mies.)",
+      "reasonNote": "Odwołanie zaakceptowane przez tenikokoro. Okres pokuty aktywny do 2027-03-06 12:36 UTC.",
       "unlockAtText": null,
-      "updatedAt": "06.12.2026, 13:35"
+      "updatedAt": "06.12.2026, 13:36"
     }
   }
 }
