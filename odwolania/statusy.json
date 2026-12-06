@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12.2026, 13:32",
+  "updated_at": "06.12.2026, 13:33",
   "by_user": {
     "1407825621849215027": {
       "appealId": "ODW-PU5VF8",
@@ -11,13 +11,13 @@
       "updatedAt": "06.12.2026, 13:13"
     },
     "1079496298354454719": {
-      "appealId": "ODW-3V8VQ8",
+      "appealId": "ODW-BWRL55",
       "userId": "1079496298354454719",
-      "status": "ACCEPTED",
-      "statusLabel": "Zaakceptowano – Unban nadany (okres pokuty 3 mies.)",
-      "reasonNote": "Odwołanie zaakceptowane przez satsumapl.. Okres pokuty aktywny do 2027-03-06 12:30 UTC.",
+      "status": "COOLDOWN_PENANCE_6_5M",
+      "statusLabel": "Odrzucono automatycznie (karencja / brak możliwości odwołania)",
+      "reasonNote": "Otrzymałeś bana podczas okresu pokuty (karencja 6,5 miesiąca). Możesz odwołać się dopiero od: 21.06.2027, 13:32.",
       "unlockAtText": "21.06.2027, 13:32",
-      "updatedAt": "06.12.2026, 13:30"
+      "updatedAt": "06.12.2026, 13:33"
     }
   },
   "by_code": {
@@ -38,6 +38,15 @@
       "reasonNote": "Odwołanie zaakceptowane przez satsumapl.. Okres pokuty aktywny do 2027-03-06 12:30 UTC.",
       "unlockAtText": "21.06.2027, 13:32",
       "updatedAt": "06.12.2026, 13:30"
+    },
+    "ODW-BWRL55": {
+      "appealId": "ODW-BWRL55",
+      "userId": "1079496298354454719",
+      "status": "COOLDOWN_PENANCE_6_5M",
+      "statusLabel": "Odrzucono automatycznie (karencja / brak możliwości odwołania)",
+      "reasonNote": "Otrzymałeś bana podczas okresu pokuty (karencja 6,5 miesiąca). Możesz odwołać się dopiero od: 21.06.2027, 13:32.",
+      "unlockAtText": "21.06.2027, 13:32",
+      "updatedAt": "06.12.2026, 13:33"
     }
   }
 }
